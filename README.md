@@ -50,8 +50,8 @@ python titanic.py
 
 ```
 .
-├── titanic_org.ipynb     # notebook with the analysis
-├── titanic.py            # clean version of the code
-├── Titanic-Dataset.csv   # data
+├── titanic.ipynb         # notebook with the preprocessing, model, and cross-validation
+├── Titanic-Dataset.csv   # dataset
+├── .gitignore
 └── README.md
 ```
