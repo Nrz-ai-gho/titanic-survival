@@ -34,7 +34,7 @@ For comparison, always predicting "did not survive" gives about 0.62 accuracy.
 python -m venv .venv
 source .venv/bin/activate
 pip install pandas scikit-learn
-python titanic.py
+python titanic.ipynb
 ```
 
 `Titanic-Dataset.csv` must be in the same folder as the script.
